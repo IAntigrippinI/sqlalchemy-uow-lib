@@ -1,6 +1,6 @@
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 
-from .transaction import SqlAlchemyUnitOfWork
+from .unit_of_work import SqlAlchemyUnitOfWork
 
 
 class SqlAlchemyUowFactory:
