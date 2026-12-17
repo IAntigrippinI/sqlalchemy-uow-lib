@@ -1,6 +1,6 @@
 ## Common lib for work with sqlalchemy transaction
 
-### Version: 0.1.0
+### Version: 0.1.1
 
 ### Using
     create database:
